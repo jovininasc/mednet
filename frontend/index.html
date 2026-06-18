@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedNet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="10" y="3" width="4" height="18" rx="2" fill="white"/>
+                        <rect x="3" y="10" width="18" height="4" rx="2" fill="white"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1><span class="med">Med</span><span class="net">Net</span></h1>
+                    <p class="subtitle" id="subtitleText">Otimização de recursos para maximização de lucro</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a href="historico.html" class="btn-historico">Histórico</a>
+                <button type="button" id="toggleOp" class="toggle-op" title="Alternar entre Maximizar e Minimizar">
+                    <span class="toggle-op-icon">▲</span>
+                    <span id="toggleLabel">Max</span>
+                </button>
+            </div>
+        </header>
+
+        <div id="formCard" class="card">
+
+            <div class="card-section">
+                <p class="section-label">Configuração</p>
+                <p class="section-desc">Defina a dimensão do problema</p>
+                <div class="config-row">
+                    <div class="form-group">
+                        <label class="label">Medicamentos</label>
+                        <div class="tag-input" id="tagInput">
+                            <input type="text" id="medInput" class="tag-text-input" placeholder="Nome e Enter para adicionar...">
+                        </div>
+                        <span class="hint">Pressione Enter para adicionar cada medicamento</span>
+                    </div>
+                    <div class="form-group">
+                        <label class="label">Restrições</label>
+                        <div class="tag-input tag-input-rest" id="tagInputRest">
+                            <input type="text" id="restInput" class="tag-text-input" placeholder="Nome e Enter para adicionar...">
+                        </div>
+                        <span class="hint">Pressione Enter para adicionar cada restrição</span>
+                    </div>
+                </div>
+            </div>
+
+            <form id="formulario">
+                <input type="hidden" name="numVars" id="hiddenVars">
+                <input type="hidden" name="numRestricoes" id="hiddenRestricoes">
+                <input type="hidden" name="opType" id="hiddenOpType" value="max">
+
+                <div id="campos"></div>
+
+                <div id="btnContainer" class="btn-container" style="display:none">
+                    <button type="submit" class="btn-primary" id="btnResolver">
+                        <span>Resolver</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+
+        </div>
+
+        <div id="resultadoSection" style="display:none"></div>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

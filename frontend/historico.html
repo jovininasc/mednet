@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedNet — Histórico</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="10" y="3" width="4" height="18" rx="2" fill="white"/>
+                        <rect x="3" y="10" width="18" height="4" rx="2" fill="white"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1><span class="med">Med</span><span class="net">Net</span></h1>
+                    <p class="subtitle">Histórico de problemas resolvidos</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a href="index.html" class="btn-historico">← Novo Problema</a>
+            </div>
+        </header>
+
+        <div id="listaProblemas">
+            <div class="loading-state">Carregando histórico...</div>
+        </div>
+
+    </div>
+    <script src="historico.js"></script>
+</body>
+</html>
